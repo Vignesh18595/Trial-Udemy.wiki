@@ -1,3 +1,8 @@
+# TOC
+1. [Title](#Title)
+2. [Subtitle](#subtitle)
+
+
 # Title
 ## Sub-title
 The document starts here
